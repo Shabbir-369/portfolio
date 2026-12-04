@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --scroll-progress: 0;
+}
+
+html {
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  margin: 0;
+}
+
+/* Custom hairline scrollbar for refined editorial feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(130, 124, 114, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 100, 50, 0.65);
+}
+
+.architectural-hairline {
+  background-image: linear-gradient(
+    to right,
+    rgba(125, 120, 110, 0.22),
+    rgba(125, 120, 110, 0.06)
+  );
+  height: 1px;
+}
+
+.glass-panel-light {
+  background: rgba(244, 241, 234, 0.78);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  border: 1px solid rgba(17, 20, 25, 0.1);
+}
+
+.glass-panel-dark {
+  background: rgba(17, 20, 25, 0.76);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  border: 1px solid rgba(244, 241, 234, 0.12);
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateY(0px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(4px);
+  }
+}
+
+.animate-scroll-cue {
+  animation: subtlePulse 2.4s ease-in-out infinite;
+}
