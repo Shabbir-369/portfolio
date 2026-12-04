@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://ezzyshabbir.xyz/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ezzyshabbir.xyz/og-image.png</image:loc>
+      <image:title>Shabbir Ezzy — Software Developer in Indore, India</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ezzyshabbir.xyz/media/projects/claimatlas.png</image:loc>
+      <image:title>ClaimAtlas — Evidence Intelligence Workspace by Shabbir Ezzy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ezzyshabbir.xyz/media/projects/agrisense.png</image:loc>
+      <image:title>AgriSense — Connected Agriculture Platform by Shabbir Ezzy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ezzyshabbir.xyz/media/projects/dsa-tracker.png</image:loc>
+      <image:title>DSA Journey Tracker — Personal Learning Workspace by Shabbir Ezzy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ezzyshabbir.xyz/media/projects/voicelens-screenshot.webp</image:loc>
+      <image:title>VoiceLens — Voice-Powered Web Intelligence by Shabbir Ezzy</image:title>
+    </image:image>
+  </url>
+</urlset>

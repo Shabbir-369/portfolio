@@ -1,0 +1,39 @@
+# Shabbir Ezzy
+
+> Software Developer and B.Tech Information Technology student based in Indore, Madhya Pradesh, India. Studying at Medicaps University (expected graduation May 2028).
+
+- Website: https://ezzyshabbir.xyz/
+- GitHub: https://github.com/Shabbir-369
+- LinkedIn: https://www.linkedin.com/in/shabbir-ezzy/
+- Location: Indore, Madhya Pradesh, India
+- Education: B.Tech in Information Technology, Medicaps University (expected May 2028)
+- Motto: Every ‘what if?’ deserves an experiment.
+
+## Core Capabilities
+- Frontend & Experience: JavaScript, TypeScript, React, Next.js, HTML & CSS, UI engineering
+- Backend & Data: Node.js, Express, Python, REST APIs, PostgreSQL, MySQL, MongoDB, Firebase
+- AI & Intelligent Systems: LLM integrations, RAG, Vector search, LangGraph, Whisper, Ollama
+- Tools & Experiments: Git & GitHub, Linux, Docker, ESP32, Android, Arduino
+
+## Selected Projects
+- [ClaimAtlas](https://github.com/moviesindia/claimatlas): Evidence intelligence workspace (React, TypeScript, FastAPI, LangGraph, Grok API) — Research prototype
+- [AgriSense](https://agrisense-medicaps.vercel.app/): Connected agriculture platform with ESP32 telemetry (React, Vite, Node.js, Express, MySQL, ESP32) — Prototype
+- [DSA Journey Tracker](https://dsa-tracker-dev.vercel.app/): Workspace for consistent DSA practice (HTML, CSS, JavaScript, Firebase) — Live project
+- [SkillsForge](https://github.com/priyanshujaiswal17/skillsforge): Bilingual operator skill matrix & certification tracker (Next.js, TypeScript, Prisma) — 1st place at CodeSprint ’26
+- [VoiceLens](https://github.com/Shabbir-369/VoiceLens-Hackathon_build): Voice-powered web intelligence with retrieval-first search and Fish Audio TTS
+- [DualRec](https://github.com/Shabbir-369/DualRec): Two-device Android screen & audio recording synchronization over Bluetooth RFCOMM
+- [TruthLens AI](https://github.com/moviesindia/TruthLens-AI): Evidence-first information gap detection
+- [Northstar](https://github.com/Shabbir-369/CODE-E-FIESTA): Multi-agent lead operations MVP with human approval gate
+- [SupportMind](https://github.com/moviesindia/hacktoberfest-hackathon): Document-grounded support assistant using BM25 + vector retrieval
+- [Chintu](https://github.com/Shabbir-369/Chintu-Whatsapp-BOT-CR): WhatsApp class representative assistant (Node.js, Baileys, Gemini, PostgreSQL)
+- [StaffSync](https://github.com/Shabbir-369/StaffSync): Role-based HR management system (React, Redux Toolkit, Node.js, MongoDB)
+- [SyncRec](https://github.com/Shabbir-369/SyncRec): Offline Bluetooth Android recording experiment (Alpha)
+- [Quran Web](https://github.com/moviesindia/Quran-WEB-development): Reading and listening web experience (Work in progress)
+
+## Hackathons & Awards
+- 1st place · CodeSprint ’26 (ARKFEST ’26, SAGE University, Indore, 2026) for SkillsForge
+- Top 10 · HACK IT BROS ’26 (SlowBros Labs × Botmartz AI Solutions, Indore, 2026) for CareBridge
+- Smart India Hackathon 2025 Internal Round (Medicaps University, Team The Kernel Crew)
+- AI Day Indore (Context.dev × Fish Audio / Nerds Room at Orange Data Tech, 2026)
+- Hacktoberfest Hack Day (PyData Indore × MLH, 2026)
+- Build with AI: Code for Communities 2.0 (GDG Indore × Botmartz AI Solutions, 2026)

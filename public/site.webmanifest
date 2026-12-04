@@ -1,0 +1,16 @@
+{
+  "name": "Shabbir Ezzy — Developer Portfolio",
+  "short_name": "Shabbir Ezzy",
+  "description": "Portfolio of Shabbir Ezzy — Software Developer and B.Tech IT student in Indore, Madhya Pradesh, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F1EA",
+  "theme_color": "#111419",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

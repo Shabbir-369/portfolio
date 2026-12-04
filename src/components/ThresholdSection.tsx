@@ -23,14 +23,15 @@ export function ThresholdSection({ onJump }: ThresholdSectionProps) {
           <h1 className="font-serif text-5xl sm:text-7xl xl:text-[5.25rem] leading-[0.96] tracking-tight text-[#111419] mb-6">
             Shabbir Ezzy
             <span className="block italic text-[#C86432] mt-1">
-              Curious by default.
+              Developer in Indore.
             </span>
           </h1>
 
           <p className="max-w-xl text-base sm:text-lg text-[#111419]/80 leading-relaxed mb-4 bg-[#F4F1EA]/65 backdrop-blur-sm rounded-2xl p-4 sm:p-5 border border-[#111419]/8">
-            “{PROFILE.motto}” — Developer and B.Tech Information Technology student at{' '}
+            <span className="font-semibold text-[#111419]">Curious by default</span> — “{PROFILE.motto}”
+            Software developer and B.Tech Information Technology student at{' '}
             <span className="font-semibold text-[#111419]">{PROFILE.university}</span>{' '}
-            (expected graduation {PROFILE.expectedGraduation}), building full-stack
+            in Indore (expected graduation {PROFILE.expectedGraduation}), building full-stack
             products, evidence-grounded AI workflows, and connected hardware experiments.
           </p>
 
